@@ -110,6 +110,9 @@ Output:
 
 
 ## RESULT: 
+<img width="1917" height="1020" alt="EX 2 2" src="https://github.com/user-attachments/assets/dd52fbaa-0572-4e9e-8118-5fed17def2e9" />
+
+
 Thus, the 3D model is created from given isometric drawing.
 
 
